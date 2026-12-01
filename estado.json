@@ -3,8 +3,8 @@
   "MU",
   "RHHBY",
   "TSM",
-  "SHEL",
-  "CSCO"
+  "CSCO",
+  "SHEL"
  ],
  "🇨🇴 Colombia": [
   "PFCIBEST.CL",
@@ -14,8 +14,8 @@
   "ISA.CL"
  ],
  "🌱 En crecimiento (riesgo alto)": [
-  "RITM",
   "ZETA",
+  "RITM",
   "IBRX",
   "CRGY",
   "BB"
@@ -24,13 +24,13 @@
   "SCHD",
   "IWD",
   "VTV",
-  "VIG",
-  "RSP"
+  "IVE",
+  "VIG"
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
   "HYPE",
-  "QNT",
   "NEAR",
+  "QNT",
   "ZEC",
   "USDY"
  ]
