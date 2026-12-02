@@ -1,10 +1,10 @@
 {
  "🏛️ Consolidadas EE. UU.": [
   "MU",
-  "RHHBY",
   "TSM",
-  "CSCO",
-  "SHEL"
+  "RHHBY",
+  "SHEL",
+  "AMZN"
  ],
  "🇨🇴 Colombia": [
   "PFCIBEST.CL",
@@ -14,18 +14,18 @@
   "ISA.CL"
  ],
  "🌱 En crecimiento (riesgo alto)": [
-  "ZETA",
+  "CRGY",
   "RITM",
   "IBRX",
-  "CRGY",
-  "BB"
+  "BB",
+  "LFST"
  ],
  "🧺 ETF (solo por precio)": [
   "SCHD",
   "IWD",
   "VTV",
-  "IVE",
-  "VIG"
+  "RSP",
+  "IVE"
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
   "HYPE",
