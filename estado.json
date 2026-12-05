@@ -2,9 +2,9 @@
  "🏛️ Consolidadas EE. UU.": [
   "MU",
   "RHHBY",
-  "TSM",
-  "AMZN",
-  "SHEL"
+  "PG",
+  "SHEL",
+  "AMZN"
  ],
  "🇨🇴 Colombia": [
   "PFCIBEST.CL",
@@ -16,9 +16,9 @@
  "🌱 En crecimiento (riesgo alto)": [
   "RITM",
   "IBRX",
-  "CRGY",
   "BB",
-  "LFST"
+  "VIAV",
+  "CRGY"
  ],
  "🧺 ETF (solo por precio)": [
   "SCHD",
