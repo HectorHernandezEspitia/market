@@ -17,8 +17,8 @@
   "RITM",
   "IBRX",
   "BB",
-  "VIAV",
-  "CRGY"
+  "CRGY",
+  "LFST"
  ],
  "🧺 ETF (solo por precio)": [
   "SCHD",
@@ -29,8 +29,8 @@
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
   "NEAR",
-  "ZEC",
   "HYPE",
+  "ZEC",
   "QNT",
   "USDY"
  ]
