@@ -2,9 +2,9 @@
  "🏛️ Consolidadas EE. UU.": [
   "MU",
   "PG",
-  "RHHBY",
+  "SHEL",
   "AMZN",
-  "SHEL"
+  "KO"
  ],
  "🇨🇴 Colombia": [
   "MINEROS.CL",
@@ -24,13 +24,13 @@
   "SCHD",
   "IWD",
   "VTV",
-  "VIG",
-  "RSP"
+  "RSP",
+  "VIG"
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
-  "NEAR",
   "ZEC",
   "QNT",
+  "NEAR",
   "HYPE",
   "USDY"
  ]
