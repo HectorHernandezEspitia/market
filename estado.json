@@ -1,14 +1,14 @@
 {
  "🏛️ Consolidadas EE. UU.": [
   "MU",
+  "AMZN",
   "PG",
   "SHEL",
-  "AMZN",
   "KO"
  ],
  "🇨🇴 Colombia": [
-  "MINEROS.CL",
   "PFCIBEST.CL",
+  "MINEROS.CL",
   "ECOPETROL.CL",
   "GEB.CL",
   "ISA.CL"
@@ -16,8 +16,8 @@
  "🌱 En crecimiento (riesgo alto)": [
   "RITM",
   "BB",
-  "CRGY",
   "IBRX",
+  "CRGY",
   "LFST"
  ],
  "🧺 ETF (solo por precio)": [
@@ -28,10 +28,10 @@
   "RSP"
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
-  "QNT",
   "ZEC",
-  "NEAR",
+  "QNT",
   "HYPE",
+  "NEAR",
   "USDY"
  ]
 }
