@@ -1,9 +1,9 @@
 {
  "🏛️ Consolidadas EE. UU.": [
   "MU",
-  "SHEL",
   "AMZN",
-  "KO",
+  "TSM",
+  "SHEL",
   "PG"
  ],
  "🇨🇴 Colombia": [
@@ -14,11 +14,11 @@
   "ISA.CL"
  ],
  "🌱 En crecimiento (riesgo alto)": [
-  "BB",
   "RITM",
   "CRGY",
   "IBRX",
-  "LFST"
+  "LFST",
+  "AXTI"
  ],
  "🧺 ETF (solo por precio)": [
   "SCHD",
@@ -29,9 +29,9 @@
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
   "QNT",
+  "PEPE",
   "ZEC",
   "HYPE",
-  "NEAR",
-  "PEPE"
+  "LEO"
  ]
 }
