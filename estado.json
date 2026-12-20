@@ -3,8 +3,8 @@
   "MU",
   "AMZN",
   "TSM",
-  "SHEL",
-  "PG"
+  "PG",
+  "SHEL"
  ],
  "🇨🇴 Colombia": [
   "PFCIBEST.CL",
@@ -23,8 +23,8 @@
  "🧺 ETF (solo por precio)": [
   "SCHD",
   "IWD",
-  "VNQ",
   "VTV",
+  "VNQ",
   "VIG"
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
@@ -32,6 +32,6 @@
   "PEPE",
   "ZEC",
   "HYPE",
-  "LEO"
+  "ENA"
  ]
 }
