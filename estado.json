@@ -2,15 +2,15 @@
  "🏛️ Consolidadas EE. UU.": [
   "MU",
   "AMZN",
-  "PG",
+  "TSM",
   "SHEL",
-  "TSM"
+  "PG"
  ],
  "🇨🇴 Colombia": [
   "PFCIBEST.CL",
   "MINEROS.CL",
-  "GEB.CL",
   "ECOPETROL.CL",
+  "GEB.CL",
   "ISA.CL"
  ],
  "🌱 En crecimiento (riesgo alto)": [
@@ -28,10 +28,10 @@
   "RSP"
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
-  "QNT",
   "ZEC",
-  "PEPE",
   "HYPE",
-  "ENA"
+  "QNT",
+  "PEPE",
+  "NEAR"
  ]
 }
