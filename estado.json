@@ -2,9 +2,9 @@
  "🏛️ Consolidadas EE. UU.": [
   "MU",
   "AMZN",
-  "TSM",
+  "PG",
   "SHEL",
-  "PG"
+  "KO"
  ],
  "🇨🇴 Colombia": [
   "PFCIBEST.CL",
@@ -23,15 +23,15 @@
  "🧺 ETF (solo por precio)": [
   "SCHD",
   "IWD",
+  "VNQ",
   "VTV",
-  "VIG",
-  "RSP"
+  "VIG"
  ],
  "🪙 Cripto (riesgo muy alto, solo por precio)": [
-  "ZEC",
+  "VVV",
   "HYPE",
+  "ZEC",
   "QNT",
-  "PEPE",
-  "NEAR"
+  "PEPE"
  ]
 }
